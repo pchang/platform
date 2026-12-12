@@ -31,5 +31,5 @@
 
 /* A set-aside conversation's Ask icon, quiet, where a process has its progress bar. */
 .app-process-dock__ask {
-  color: var(--pf-t--global--icon--color--subtle);
+  color: var(--pf-t--global--text--color--subtle);
 }
