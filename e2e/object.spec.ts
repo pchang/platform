@@ -165,7 +165,7 @@ test('Previous and Next step through the list an object was opened from, in its 
   await actAs(page, 'Ben Okafor');
   await page.goto('/#/type/AdverseEvent');
   await expect(listCard(page, 'AE-001')).toBeVisible({ timeout: 30_000 });
-  const order = await list(page).locator('.pf-v6-l-gallery .pf-v6-c-card').evaluateAll((cards) => cards.map((c) => c.getAttribute('data-opens')!.split('/').pop()));
+  const order = await list(page).locator('.pf-v6-l-gallery .pf-v6-c-card').evaluateAll((cards) => cards.map((c) => c.getAttribute('data-opens')!.split('/').pop()!));
   expect(order.length).toBeGreaterThan(2);
 
   await listCard(page, order[0]).locator('.pf-v6-c-card__body').click({ position: { x: 4, y: 4 } });
